@@ -1,0 +1,11 @@
+const fs=require("fs");
+const qs=JSON.parse(fs.readFileSync("questions.json","utf8"));
+let bad=0;const fail=m=>{console.error("ERROR:",m);bad++};
+if(!Array.isArray(qs)||!qs.length)fail("questions.json must be a non-empty array");
+qs.forEach((q,i)=>{const n="Question "+(i+1);
+for(const k of ["who","claim","why","riz"])if(typeof q[k]!=="string"||!q[k].trim())fail(n+": missing "+k);
+if(typeof q.real!=="boolean")fail(n+": real must be true or false");
+if(!Array.isArray(q.src)||q.src.length<2)fail(n+": add at least 2 sources");
+(q.src||[]).forEach(s=>{if(!Array.isArray(s)||s.length!==2)return fail(n+": each source is [title, url]");
+try{if(new URL(s[1]).protocol!=="https:")fail(n+": source must be https: "+s[1])}catch(e){fail(n+": bad URL "+s[1])}});});
+if(bad){process.exit(1)}console.log("OK: "+qs.length+" questions valid");
