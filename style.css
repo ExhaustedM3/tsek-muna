@@ -46,3 +46,18 @@ h3{font:700 1rem "Public Sans",sans-serif;margin:1rem 0 .3rem}
 .hidden{display:none}
 footer{max-width:660px;margin:0 auto;padding:0 1rem 2rem;color:var(--mute);font-size:.82rem}
 .bar i.full{width:100%}
+.home h2{font:700 1.7rem/1.15 Newsreader,Georgia,serif;margin:0 0 .6rem}
+.lead{font:500 1.2rem/1.4 Newsreader,Georgia,serif;margin:0 0 .6rem}
+.steps{padding-left:1.2rem;margin:.3rem 0 .8rem}.steps li{margin:.35rem 0}
+.nav{display:flex;gap:.7rem;margin-top:1rem}.nav button{flex:1}.nav .next{margin-top:0;width:auto}
+.btns button:disabled{cursor:default}
+.btns button:disabled:not(.picked){opacity:.55}
+.btns button:disabled:hover{background:var(--card);border-color:var(--ink)}
+.btns button.picked{border-width:3px;box-shadow:0 0 0 3px var(--sun)}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+dialog{border:2px solid var(--ink);border-radius:12px;padding:0;max-width:min(30rem,calc(100% - 2rem));background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(6,17,26,.72)}
+dialog .box{padding:1.3rem}
+dialog h2{font:700 1.4rem Newsreader,Georgia,serif;margin:0 0 .6rem}
+dialog p{margin:.5rem 0}
+dialog .next{width:100%;margin-top:1rem}
