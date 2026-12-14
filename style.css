@@ -67,3 +67,7 @@ dialog p{margin:.5rem 0}
 dialog .next{width:100%;margin-top:1rem}
 .linkbtn:not(:disabled):hover{filter:none}.linkbtn:not(:disabled):active{transform:none;box-shadow:none}
 .btns button.picked{box-shadow:0 0 0 3px var(--sun)}
+dialog{max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem)}
+dialog .box{max-height:inherit;overflow-y:auto}
+.disc-list{list-style:none;padding:0;margin:.5rem 0 0}
+.disc-list li{margin:.8rem 0;padding-left:.9rem;border-left:3px solid var(--sun);line-height:1.55}
